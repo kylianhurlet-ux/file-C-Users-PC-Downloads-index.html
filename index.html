@@ -49,6 +49,12 @@
       user-select:none;
     }
 
+    .image{
+      background-image: url("https://http.cat/404");
+      background-size: cover;
+      background-position: center;
+    }
+
     .content{
       position:relative;
       z-index:1;
@@ -104,17 +110,17 @@
   </style>
 </head>
 <body>
-<main class="page" role="main">
-  <!-- SVG coeur en arrière-plan, aria-hidden pour ne pas gêner lecteur d'écran -->
-  <svg class="bg-heart" viewBox="0 0 32 29.6" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-    <path d="M23.6 0c-2.9 0-5.4 1.7-6.6 4.2C14.8 1.7 12.3 0 9.4 0 4.2 0 0 4.2 0 9.4 0 18.3 16 29.6 16 29.6s16-11.3 16-20.2C32 4.2 27.8 0 22.6 0z"/>
-  </svg>
+  <main class="page image" role="main">
+    <!-- SVG coeur en arrière-plan, aria-hidden pour ne pas gêner lecteur d'écran -->
+    <svg class="bg-heart" viewBox="0 0 32 29.6" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <path d="M23.6 0c-2.9 0-5.4 1.7-6.6 4.2C14.8 1.7 12.3 0 9.4 0 4.2 0 0 4.2 0 9.4 0 18.3 16 29.6 16 29.6s16-11.3 16-20.2C32 4.2 27.8 0 22.6 0z"/>
+    </svg>
 
-  <div class="content">
-    <h1><span class="hearts-inline">❤️❤️</span>J'aime Aline.</h1>
-    <p>J'aime Aline, mais parfois elle fait des petites erreurs — c'est normal.</p>
-    <a class="site-link" href="https://www.jtm.com" target="_blank" rel="noopener noreferrer">jtm.com</a>
-  </div>
-</main>
+    <div class="content">
+      <h1><span class="hearts-inline">❤️❤️</span>J'aime Aline.</h1>
+      <p>J'aime Aline, mais parfois elle fait des petites erreurs — c'est normal.</p>
+      <a class="site-link" href="https://www.jtm.com" target="_blank" rel="noopener noreferrer">jtm.com</a>
+    </div>
+  </main>
 </body>
 </html>
